@@ -1,5 +1,5 @@
 mountpoints:
   /:
-    url: "https://author-p153659-e1620914.adobeaemcloud.com/bin/franklin.delivery/AEMXSC/RefDemoEDS/main"
+    url: "https://author-p139012-e1407648.adobeaemcloud.com/bin/franklin.delivery/tausendp/ERGO/main"
     type: "markup"
     suffix: ".html"
