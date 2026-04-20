@@ -1,22 +1,22 @@
 {
   "mappings": [
-    "/content/wknd-universal/language-masters/en:/",
-    "/content/wknd-universal/language-masters/en/:/en/",
-    "/content/wknd-universal/language-masters/fr/:/fr/",
-    "/content/wknd-universal/language-masters/fr:/fr",
-    "/content/wknd-universal/language-masters/es/:/es/",
-    "/content/wknd-universal/language-masters/es:/es",
-    "/content/wknd-universal/language-masters/ja/:/ja/",
-    "/content/wknd-universal/language-masters/ja:/ja",
-    "/content/wknd-universal/language-masters/de/:/de/",
-    "/content/wknd-universal/language-masters/de:/de",
-    "/content/wknd-universal/configuration:/.helix/config.json",
-    "/content/wknd-universal/metadata:/metadata.json",
-    "/content/wknd-universal/redirects:/redirects.json",
-    "/content/wknd-universal/placeholders:/placeholders.json"
+    "/content/ERGO/language-masters/en:/",
+    "/content/ERGO/language-masters/en/:/en/",
+    "/content/ERGO/language-masters/fr/:/fr/",
+    "/content/ERGO/language-masters/fr:/fr",
+    "/content/ERGO/language-masters/es/:/es/",
+    "/content/ERGO/language-masters/es:/es",
+    "/content/ERGO/language-masters/ja/:/ja/",
+    "/content/ERGO/language-masters/ja:/ja",
+    "/content/ERGO/language-masters/de/:/de/",
+    "/content/ERGO/language-masters/de:/de",
+    "/content/ERGO/configuration:/.helix/config.json",
+    "/content/ERGO/metadata:/metadata.json",
+    "/content/ERGO/redirects:/redirects.json",
+    "/content/ERGO/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/wknd-universal/",
-    "/content/dam/wknd-universal/"
+    "/content/ERGO/",
+    "/content/dam/ERGO/"
   ]
 }
